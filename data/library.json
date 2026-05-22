@@ -1,0 +1,98 @@
+[
+    {
+        "name": "Visual Studio Code",
+        "description": "Editor de código fuente desarrollado por Microsoft. Soporte para depuración, control de versiones integrado y extensiones.",
+        "category": "Programas",
+        "exec_path": "https://code.visualstudio.com",
+        "favorite": true,
+        "usage_count": 25
+    },
+    {
+        "name": "Spotify",
+        "description": "Transmite millones de canciones y podcasts. Accede a las mejores listas de reproducción curadas.",
+        "category": "Programas",
+        "exec_path": "https://www.spotify.com",
+        "favorite": true,
+        "usage_count": 18
+    },
+    {
+        "name": "Blender",
+        "description": "Software libre de animación 3D y modelado. Creación de películas, efectos visuales, arte y renderizado.",
+        "category": "Programas",
+        "exec_path": "https://www.blender.org",
+        "favorite": false,
+        "usage_count": 8
+    },
+    {
+        "name": "Elden Ring",
+        "description": "Colaboración de FromSoftware e HIDETAKA MIYAZAKI. Experimenta el misterio de las Lands Between.",
+        "category": "Juegos",
+        "exec_path": "https://www.eldenring.com",
+        "favorite": true,
+        "usage_count": 30
+    },
+    {
+        "name": "Stardew Valley",
+        "description": "Juego de rol simulador de granjas con las características de los clásicos de la serie Harvest Moon.",
+        "category": "Juegos",
+        "exec_path": "https://www.stardewvalley.net",
+        "favorite": true,
+        "usage_count": 22
+    },
+    {
+        "name": "The Sims 4",
+        "description": "Crea historias únicas y experimenta una infinidad de posibilidades de juego.",
+        "category": "Juegos",
+        "exec_path": "https://www.thesims.com",
+        "favorite": false,
+        "usage_count": 15
+    },
+    {
+        "name": "Hollow Knight",
+        "description": "Un juego de acción y exploración en un mundo sombrío lleno de misterios.",
+        "category": "Juegos",
+        "exec_path": "https://www.hollowknight.com",
+        "favorite": true,
+        "usage_count": 28
+    },
+    {
+        "name": "Terraria",
+        "description": "Aventura de exploración y construcción en 2D con combate y minería.",
+        "category": "Juegos",
+        "exec_path": "https://www.terraria.org",
+        "favorite": false,
+        "usage_count": 12
+    },
+    {
+        "name": "GIMP",
+        "description": "Editor de imágenes libre y de código abierto. Herramienta profesional para diseño gráfico.",
+        "category": "Programas",
+        "exec_path": "https://www.gimp.org",
+        "favorite": false,
+        "usage_count": 7
+    },
+    {
+        "name": "Firefox",
+        "description": "Navegador web rápido, privado y de código abierto. Desarrollado por Mozilla.",
+        "category": "Programas",
+        "exec_path": "https://www.mozilla.org",
+        "favorite": true,
+        "usage_count": 35
+    },
+    {
+        "name": "Celeste",
+        "description": "Juego de plataformas de desafío con mecánicas de movimiento precisas y narrativa emotiva.",
+        "category": "Juegos",
+        "exec_path": "https://www.celestegame.com",
+        "favorite": false,
+        "usage_count": 5
+    },
+    {
+        "name": "OBS Studio",
+        "description": "Software de streaming y grabación de código abierto. Captura, mezcla y transmite contenido de video.",
+        "category": "Programas",
+        "exec_path": "https://obsproject.com",
+        "favorite": false,
+        "usage_count": 6
+    }
+]
